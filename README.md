@@ -20,7 +20,13 @@ npm install -g devops-wrangler
 
 ### Claude Code
 
-Add to your Claude Code MCP settings (`~/.claude/mcp_servers.json`):
+The easiest way to add the server:
+
+```bash
+claude mcp add --transport stdio devops-wrangler -- npx devops-wrangler
+```
+
+Or manually add to your MCP settings (`~/.claude/mcp_servers.json`):
 
 ```json
 {
