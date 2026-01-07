@@ -1,0 +1,33 @@
+# Source files (only publish dist/)
+src/
+
+# TypeScript config
+tsconfig.json
+
+# Source maps
+*.map
+
+# Development files
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# Tests
+__tests__/
+*.test.ts
+*.spec.ts
+coverage/
+
+# Claude Code
+.claude/
+
+# Git
+.git/
+.gitignore
+
+# Misc
+*.log
+node_modules/

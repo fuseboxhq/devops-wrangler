@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Build output (commit dist/ for npm, or exclude if using prepublishOnly)
+# dist/
+
+# Environment files
+.env
+.env.*
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude Code local settings
+.claude/
+
+# Internal documentation (not for public repo)
+architecture.md
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Test coverage
+coverage/
+
+# Temporary files
+*.tmp
+*.temp
